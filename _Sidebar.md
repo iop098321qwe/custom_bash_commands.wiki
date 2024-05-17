@@ -1,2 +1,3 @@
 # [Aliases](Aliases)
-* [Functions](Functions)
+* info
+# [Functions](Functions)
