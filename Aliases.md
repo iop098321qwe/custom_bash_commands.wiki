@@ -1,1 +1,1 @@
-aliases
+Aliases are commands that are defined to use other commands. This can allow you to turn multiple commands into a single command, or change the function of an already existing command by automatically passing flags.
