@@ -1,3 +1,4 @@
-# [Aliases](Aliases)
+# Home
+## [Aliases](Aliases)
 * [fcom](fcom)
-# [Functions](Functions)
+## [Functions](Functions)
