@@ -1,5 +1,5 @@
 # Home
 ## [Aliases](Aliases)
-[fman](fman)
 [fcom](fcom)
+[fman](fman)
 ## [Functions](Functions)
