@@ -1,4 +1,11 @@
 # Steps for Updating [Custom Bash Commands (CBC)](https://github.com/iop098321qwe/custom_bash_commands)
+**Table of Contents**
+[Planning]()
+[Changing]()
+[Testing]()
+[Updating cbcs]()
+[Updating Wiki]()
+[]()
 
 ## 1. Planning the edit for the script
 ## 2. Making the changes to the script
