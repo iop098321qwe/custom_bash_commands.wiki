@@ -1,4 +1,4 @@
-# Home
+# [Home](Home)
 
 ## [Aliases](Aliases)
 [back](back)
