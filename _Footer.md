@@ -1,1 +1,0 @@
-Check out the GitHub repository by following this [link](https://github.com/ajeetdsouza/zoxide).
