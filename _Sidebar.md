@@ -1,7 +1,6 @@
 # [Home](Home)
 
 <aliases>## [Aliases](Aliases)</aliases>
-<br>
 ****[back](back)****
 ****[cbc](cbc)****
 ****[cbcc](cbcc)****
