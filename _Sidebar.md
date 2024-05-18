@@ -56,5 +56,7 @@
 
 ## [Functions](Functions)
 
+**[rmconf](rmconf)**
+
 ## [Additional Software](Additional-Software)
 **[zoxide](zoxide)**
