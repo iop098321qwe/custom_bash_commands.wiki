@@ -4,7 +4,7 @@
 * [Changing]()
 * [Testing]()
 * [Updating cbcs]()
-* [Updating Wiki](#5.-updating-the-wiki)
+* [Updating Wiki](https://github.com/iop098321qwe/custom_bash_commands/wiki/Steps-to-Update#5-updating-the-wiki)
 []()
 
 ## 1. Planning the edit for the script
