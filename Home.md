@@ -8,3 +8,9 @@ You can use the following command to immediately open this page in your default 
 ```bash 
 wiki
 ```
+
+## Configuration
+You can change the configuration file using the following command:
+```bash
+conf
+```
