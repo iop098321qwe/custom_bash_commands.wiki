@@ -1,10 +1,10 @@
 # Steps for Updating [Custom Bash Commands (CBC)](https://github.com/iop098321qwe/custom_bash_commands)
 **Table of Contents**
-* [Planning](#1.-planning-the-edit-for-the-script)
+* [Planning](#1-planning-the-edit-for-the-script)
 * [Changing]()
 * [Testing]()
 * [Updating cbcs]()
-* [Updating Wiki](https://github.com/iop098321qwe/custom_bash_commands/wiki/Steps-to-Update#5-updating-the-wiki)
+* [Updating Wiki](#5-updating-the-wiki)
 []()
 
 ## 1. Planning the edit for the script
