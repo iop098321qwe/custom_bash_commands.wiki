@@ -1,5 +1,7 @@
 # Home
+
 ## [Aliases](Aliases)
+
 [back](back)
 [cbc](cbc)
 [cbcc](cbcc)
@@ -11,5 +13,9 @@
 [fman](fman)
 [rma](rma)
 [temp](temp)
+
 ## [Functions](Functions)
+
 ## [Additional Software](Additional-Software)
+
+[zoxide](zoxide)
