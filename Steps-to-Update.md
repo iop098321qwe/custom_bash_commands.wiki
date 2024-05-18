@@ -17,6 +17,9 @@
 ## 3. Testing the script
 
 ## 4. Reviewing Changes
+### 1. Check for organizational structure.
+* Does it make sense?
+[ ]
 
 ## 5. Updating the `cbcs` and `cbcs -h` function
 
