@@ -1,6 +1,8 @@
 # [Home](Home)
 
-## [Aliases](Aliases)
+<details>
+<aliases>## [Aliases](Aliases)</aliases>
+<br>
 ****[back](back)****
 ****[cbc](cbc)****
 ****[cbcc](cbcc)****
@@ -52,6 +54,7 @@
 ****[temp](temp)****
 ****[ucbc](ucbc)****
 ****[x](x)****
+</details>
 
 ## [Functions](Functions)
 
