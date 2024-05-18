@@ -18,7 +18,6 @@ Aliases are commands that are defined to use other commands. This can allow you 
 * [dtr](dtr)
 * [editbash](editbash)
 * [ext](ext)
-* [ff](ff)
 * [fcom](fcom) - Find commands using `fzf`
 * [fman](fman) - Find command manuals using `fzf`
 * [gs](gs)
