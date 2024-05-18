@@ -1,1 +1,1 @@
-[Link](https://github.com/ajeetdsouza/zoxide)
+Check out the GitHub repository by following this [link](https://github.com/ajeetdsouza/zoxide).
