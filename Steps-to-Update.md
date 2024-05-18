@@ -3,6 +3,7 @@
 * [Planning](#1-planning-the-edit-for-the-script)
 * [Changing]()
 * [Testing]()
+* [Reviewing](#4-reviewing-changes)
 * [Updating cbcs]()
 * [Updating Wiki](#6-updating-the-wiki)
 []()
@@ -15,7 +16,7 @@
 
 ## 3. Testing the script
 
-## 4.
+## 4. Reviewing Changes
 
 ## 5. Updating the `cbcs` and `cbcs -h` function
 
