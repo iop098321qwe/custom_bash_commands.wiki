@@ -1,6 +1,6 @@
-**# [Home](Home)**
+# [Home](Home)
 
-**## [Aliases](Aliases)**
+## [Aliases](Aliases)
 ****[back](back)****
 ****[cbc](cbc)****
 ****[cbcc](cbcc)****
@@ -53,7 +53,7 @@
 ****[ucbc](ucbc)****
 ****[x](x)****
 
-**## [Functions](Functions)**
+## [Functions](Functions)
 
-**## [Additional Software](Additional-Software)**
+## [Additional Software](Additional-Software)
 **[zoxide](zoxide)**
