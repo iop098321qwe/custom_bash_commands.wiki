@@ -1,7 +1,6 @@
 # Home
 
 ## [Aliases](Aliases)
-
 [back](back)
 [cbc](cbc)
 [cbcc](cbcc)
@@ -17,5 +16,4 @@
 ## [Functions](Functions)
 
 ## [Additional Software](Additional-Software)
-
 [zoxide](zoxide)
