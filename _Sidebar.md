@@ -63,4 +63,3 @@
 ## [Additional Software](Additional-Software)
 **[zoxide](zoxide)**
 
-testing
