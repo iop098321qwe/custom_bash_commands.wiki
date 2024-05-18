@@ -1,5 +1,6 @@
-Welcome to the custom_bash_commands wiki!
+Welcome to the [custom_bash_commands](https://github.com/iop098321qwe/custom_bash_commands) wiki!
 
-Information on the functions, aliases, and settings of the CBC as well as installation, maintenance, and additional helpful knowledge can be found here.
+Information on the [functions](Functions), [aliases](Aliases), and settings of the CBC as well as installation, maintenance, and additional helpful knowledge can be found here.
 
-We will have a link in the CBC script that will display on the command line when used.
+You can use 
+```bash wiki```
