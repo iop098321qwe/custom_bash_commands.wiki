@@ -4,7 +4,7 @@
 * [Changing]()
 * [Testing]()
 * [Updating cbcs]()
-* [Updating Wiki](#5-updating-the-wiki)
+* [Updating Wiki](#6-updating-the-wiki)
 []()
 []()
 []()
@@ -15,6 +15,8 @@
 
 ## 3. Testing the script
 
-## 4. Updating the `cbcs` and `cbcs -h` function
+## 4.
 
-## 5. Updating the [wiki](https://github.com/iop098321qwe/custom_bash_commands/wiki)
+## 5. Updating the `cbcs` and `cbcs -h` function
+
+## 6. Updating the [wiki](https://github.com/iop098321qwe/custom_bash_commands/wiki)
