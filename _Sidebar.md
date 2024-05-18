@@ -1,8 +1,8 @@
 # [Home](Home)
 
 ## [Aliases](Aliases)
-##### [back](back)
-##### [cbc](cbc)
+[back](back)
+[cbc](cbc)
 [cbcc](cbcc)
 [cdgh](cdgh)
 [cls](cls)
