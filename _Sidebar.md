@@ -17,7 +17,6 @@
 [dtr](dtr)
 [editbash](editbash)
 [ext](ext)
-[ff](ff)
 [fcom](fcom)
 [fman](fman)
 [gs](gs)
