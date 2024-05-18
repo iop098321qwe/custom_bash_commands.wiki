@@ -1,5 +1,7 @@
 # [Home](Home)
 
+**[Steps to Update](Steps to Update)**
+
 ## [Aliases](Aliases)
 
 **[back](back)**
