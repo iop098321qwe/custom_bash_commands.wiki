@@ -8,9 +8,14 @@ Aliases are commands that are defined to use other commands. This can allow you 
 * [cbc](cbc)
 * [cbcc](cbcc)
 * [cdgh](cdgh)
+* [ch](ch)
+* [chup](chup)
 * [cls](cls)
 * [codecbc](codecbc)
+* [commands](commands) - List all aliases and commands
+* [comm](comm) - Alias for `commands`
 * [c](c)
+* [cp](cp)
 * [di](di)
 * [dispatch](dispatch)
 * [dl](dl)
@@ -22,6 +27,12 @@ Aliases are commands that are defined to use other commands. This can allow you 
 * [ext](ext)
 * [fcom](fcom) - Find commands using `fzf`
 * [fman](fman) - Find command manuals using `fzf`
+* [fobsidian](fobsidian) - Find Obsidian notes using `fzf`
+* [fobs](fobs) - Alias for `fobsidian`
+* [foe](foe) - Alias for `fopenexact`
+* [fopen](fopen) - Find files using `fzf`
+* [fopenexact](fopenexact) - Find files using `fzf` with exact match
+* [fo](fo) - Alias for `fopen`
 * [gs](gs)
 * [gsw](gsw)
 * [gswm](gswm)
@@ -54,4 +65,5 @@ Aliases are commands that are defined to use other commands. This can allow you 
 * [temp](temp)
 * [ucbc](ucbc)
 * [x](x)
+* [z](z)
 
