@@ -5,6 +5,7 @@ Aliases are commands that are defined to use other commands. This can allow you 
 ## Aliases and Description
 
 * [back](back)
+* [c](c)
 * [cbc](cbc)
 * [cbcc](cbcc)
 * [cdgh](cdgh)
@@ -12,9 +13,8 @@ Aliases are commands that are defined to use other commands. This can allow you 
 * [chup](chup)
 * [cls](cls)
 * [codecbc](codecbc)
-* [commands](commands) - List all aliases and commands
 * [comm](comm) - Alias for `commands`
-* [c](c)
+* [commands](commands) - List all aliases and commands
 * [cp](cp)
 * [di](di)
 * [dispatch](dispatch)
@@ -27,23 +27,23 @@ Aliases are commands that are defined to use other commands. This can allow you 
 * [ext](ext)
 * [fcom](fcom) - Find commands using `fzf`
 * [fman](fman) - Find command manuals using `fzf`
-* [fobsidian](fobsidian) - Find Obsidian notes using `fzf`
+* [fo](fo) - Alias for `fopen`
 * [fobs](fobs) - Alias for `fobsidian`
+* [fobsidian](fobsidian) - Find Obsidian notes using `fzf`
 * [foe](foe) - Alias for `fopenexact`
 * [fopen](fopen) - Find files using `fzf`
 * [fopenexact](fopenexact) - Find files using `fzf` with exact match
-* [fo](fo) - Alias for `fopen`
 * [gs](gs)
 * [gsw](gsw)
 * [gswm](gswm)
 * [gswt](gswt)
+* [historysearch](historysearch)
+* [historysearchcopy](historysearchcopy)
 * [home](home)
 * [hs](hs)
 * [hsc](hsc)
 * [hse](hse)
 * [hsearch](hsearch)
-* [historysearch](historysearch)
-* [historysearchcopy](historysearchcopy)
 * [i](i)
 * [ln](ln)
 * [mv](mv)
@@ -57,9 +57,9 @@ Aliases are commands that are defined to use other commands. This can allow you 
 * [regex_help](regex_help)
 * [rfc](rfc)
 * [rh](rh)
+* [rm](rm)
 * [rma](rma)
 * [rnc](rnc)
-* [rm](rm)
 * [rsc](rsc)
 * [seebash](seebash)
 * [temp](temp)
