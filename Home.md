@@ -11,9 +11,3 @@ You can use the following command to immediately open this page in your default 
 ```bash
 wiki
 ```
-
-You can remove the config file using the following command:
-
-```bash
-rmconf
-```

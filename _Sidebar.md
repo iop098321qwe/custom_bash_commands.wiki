@@ -5,6 +5,7 @@
 ## [Commands](Commands)
 
 [conf](conf)
+[rmconf](rmconf)
 
 ## [Aliases](Aliases)
 
