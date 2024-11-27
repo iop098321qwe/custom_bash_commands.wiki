@@ -2,7 +2,7 @@
 
 **[Steps to Update](Steps-to-Update)**
 
-## [Commands](Commands/Commands.md)
+## [Commands](Commands)
 
 ## [Aliases](Aliases)
 
