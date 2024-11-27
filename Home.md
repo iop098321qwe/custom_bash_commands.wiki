@@ -12,12 +12,6 @@ You can use the following command to immediately open this page in your default 
 wiki
 ```
 
-You can change the configuration file using the following command:
-
-```bash
-conf
-```
-
 You can remove the config file using the following command:
 
 ```bash
