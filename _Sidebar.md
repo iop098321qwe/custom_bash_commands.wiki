@@ -2,6 +2,8 @@
 
 **[Steps to Update](Steps-to-Update)**
 
+## [Commands](Commands/Commands.md)
+
 ## [Aliases](Aliases)
 
 **[back](back)**
@@ -61,5 +63,5 @@
 **[rmconf](rmconf)**
 
 ## [Additional Software](Additional-Software)
-**[zoxide](zoxide)**
 
+**[zoxide](zoxide)**
