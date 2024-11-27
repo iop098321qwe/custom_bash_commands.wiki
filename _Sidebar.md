@@ -4,6 +4,8 @@
 
 ## [Commands](Commands)
 
+[conf](conf)
+
 ## [Aliases](Aliases)
 
 **[back](back)**
