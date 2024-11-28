@@ -47,7 +47,7 @@
 **[fopenexact](fopenexact)**
 **[fopen](fopen)**
 **[fzf](fzf)**
-gpfom
+**[gpfom](gpfom)**
 **[gs](gs)**
 **[gsw](gsw)**
 **[gswm](gswm)**
@@ -85,8 +85,8 @@ gpfom
 **[v](v)**
 **[x](x)**
 **[z](z)**
-**[:wq](:wq)**
-**[`:q`](:q)**
+**[wq](wq)**
+**[q](q)**
 
 ## [Functions](Functions)
 
