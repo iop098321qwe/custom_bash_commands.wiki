@@ -9,4 +9,4 @@ Information on the [functions](Functions), [aliases](Aliases), and settings of t
 **[Commands](Commands)**
 **[Aliases](Aliases)**
 **[Functions](Functions)**
-**[Additional Software](Additional Software)**
+**[Additional Software](Additional-Software)**
