@@ -5,9 +5,3 @@
 Information on the [functions](Functions), [aliases](Aliases), and settings of the CBC as well as installation, maintenance, and additional helpful knowledge can be found here.
 
 ## Commands
-
-You can use the following command to immediately open this page in your default browser:
-
-```bash
-wiki
-```
