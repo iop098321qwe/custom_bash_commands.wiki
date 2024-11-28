@@ -6,6 +6,7 @@
 
 **[conf](conf)**
 **[rmconf](rmconf)**
+**[wiki](wiki)**
 
 ## [Aliases](Aliases)
 
@@ -162,8 +163,11 @@
 
 ## [Functions](Functions)
 
+**[conf](conf)**
 **[rmconf](rmconf)**
+**[wiki](wiki)**
 
 ## [Additional Software](Additional-Software)
 
+**[zellij](zellij)**
 **[zoxide](zoxide)**
