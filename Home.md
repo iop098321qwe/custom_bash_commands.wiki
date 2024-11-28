@@ -4,4 +4,9 @@
 
 Information on the [functions](Functions), [aliases](Aliases), and settings of the CBC as well as installation, maintenance, and additional helpful knowledge can be found here.
 
-## Commands
+## Check Out These Pages for More Information
+
+**[Commands](Commands)**
+**[Aliases](Aliases)**
+**[Functions](Functions)**
+**[Additional Software](Additional Software)**
