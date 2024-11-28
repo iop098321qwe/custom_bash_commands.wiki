@@ -86,7 +86,7 @@ gpfom
 **[x](x)**
 **[z](z)**
 **[:wq](:wq)**
-**[:q](:q)**
+**[`:q`](:q)**
 
 ## [Functions](Functions)
 
