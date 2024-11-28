@@ -30,6 +30,7 @@
 **[commands](commands)**
 **[comm](comm)**
 **[cp](cp)**
+### D
 **[di](di)**
 **[dispatch](dispatch)**
 **[dl](dl)**
@@ -38,8 +39,10 @@
 **[dt](dt)**
 **[dtr](dtr)**
 **[dv](dv)**
+### E
 **[editbash](editbash)**
 **[ext](ext)**
+### F
 **[fcome](fcome)**
 **[fcom](fcom)**
 **[fcomexact](fcomexact)**
@@ -54,25 +57,37 @@
 **[fopenexact](fopenexact)**
 **[fopen](fopen)**
 **[fzf](fzf)**
+### G
 **[gpfom](gpfom)**
 **[gs](gs)**
 **[gsw](gsw)**
 **[gswm](gswm)**
 **[gswt](gswt)**
+### H
 **[historysearchexact](historysearchexact)**
 **[historysearch](historysearch)**
 **[home](home)**
 **[hsearch](hsearch)**
 **[hse](hse)**
 **[hs](hs)**
+### I
 **[i](i)**
+### J
+### K
+### L
 **[lg](lg)**
 **[ln](ln)**
+### M
 **[man](man)**
 **[mv](mv)**
 **[myip](myip)**
+### N
+### O
+### P
 **[py](py)**
 **[python](python)**
+### Q
+### R
 **[racc](racc)**
 **[rdvc](rdvc)**
 **[refresh](refresh)**
@@ -82,16 +97,25 @@
 **[rm](rm)**
 **[rnc](rnc)**
 **[rsc](rsc)**
+### S
 **[seebash](seebash)**
 **[s](s)**
+### T
 **[temp](temp)**
+### U
 **[ucbc](ucbc)**
+### V
 **[vault](vault)**
 **[ver](ver)**
 **[vim](vim)**
 **[v](v)**
+### W
+### X
 **[x](x)**
+### Y
+### Z
 **[z](z)**
+### Other
 **[wq](wq)**
 **[q](q)**
 
