@@ -4,18 +4,25 @@
 
 ## [Commands](Commands)
 
-[conf](conf)
-[rmconf](rmconf)
+**[conf](conf)**
+**[rmconf](rmconf)**
 
 ## [Aliases](Aliases)
 
 **[back](back)**
-**[cbc](cbc)**
+**[bat](bat)**
 **[cbcc](cbcc)**
+**[cbc](cbc)**
+**[c](c)**
 **[cdgh](cdgh)**
+**[ch](ch)**
+**[chup](chup)**
+**[cla](cla)**
 **[cls](cls)**
 **[codecbc](codecbc)**
-**[c](c)**
+**[commands](commands)**
+**[comm](comm)**
+**[cp](cp)**
 **[di](di)**
 **[dispatch](dispatch)**
 **[dl](dl)**
@@ -26,40 +33,60 @@
 **[dv](dv)**
 **[editbash](editbash)**
 **[ext](ext)**
+**[fcome](fcome)**
 **[fcom](fcom)**
+**[fcomexact](fcomexact)**
+**[fhelpe](fhelpe)**
+**[fhelpexact](fhelpexact)**
+**[fh](fh)**
 **[fman](fman)**
+**[fobs](fobs)**
+**[fobsidian](fobsidian)**
+**[foe](foe)**
+**[fo](fo)**
+**[fopenexact](fopenexact)**
+**[fopen](fopen)**
+**[fzf](fzf)**
+gpfom
 **[gs](gs)**
 **[gsw](gsw)**
 **[gswm](gswm)**
 **[gswt](gswt)**
-**[home](home)**
-**[hs](hs)**
-**[hsc](hsc)**
-**[hse](hse)**
-**[hsearch](hsearch)**
+**[historysearchexact](historysearchexact)**
 **[historysearch](historysearch)**
-**[historysearchcopy](historysearchcopy)**
+**[home](home)**
+**[hsearch](hsearch)**
+**[hse](hse)**
+**[hs](hs)**
 **[i](i)**
+**[lg](lg)**
 **[ln](ln)**
+**[man](man)**
 **[mv](mv)**
 **[myip](myip)**
-**[vim](vim)**
 **[py](py)**
 **[python](python)**
 **[racc](racc)**
 **[rdvc](rdvc)**
 **[refresh](refresh)**
-**[regex_help](regex_help)**
 **[rfc](rfc)**
 **[rh](rh)**
 **[rma](rma)**
-**[rnc](rnc)**
 **[rm](rm)**
+**[rnc](rnc)**
 **[rsc](rsc)**
 **[seebash](seebash)**
+**[s](s)**
 **[temp](temp)**
 **[ucbc](ucbc)**
+**[vault](vault)**
+**[ver](ver)**
+**[vim](vim)**
+**[v](v)**
 **[x](x)**
+**[z](z)**
+**[:wq](:wq)**
+**[:q](:q)**
 
 ## [Functions](Functions)
 
