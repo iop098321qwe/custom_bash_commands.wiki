@@ -1,5 +1,7 @@
 # Welcome to the [custom_bash_commands](https://github.com/iop098321qwe/custom_bash_commands) wiki
 
+## **Table of Contents**
+
 [Installation](#installation)
 
 ## Information
