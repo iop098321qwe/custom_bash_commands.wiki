@@ -6,7 +6,7 @@ Information on the [functions](Functions), [aliases](Aliases), and settings of t
 
 ## Check Out These Pages for More Information
 
-**[Commands](Commands)**
-**[Aliases](Aliases)**
-**[Functions](Functions)**
-**[Additional Software](Additional-Software)**
+* **[Commands](Commands)**
+* **[Aliases](Aliases)**
+* **[Functions](Functions)**
+* **[Additional Software](Additional-Software)**
