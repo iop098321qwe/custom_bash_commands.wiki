@@ -9,8 +9,15 @@
 
 ## [Aliases](Aliases)
 
+### A
+
+### B
+
 **[back](back)**
 **[bat](bat)**
+
+### C
+
 **[cbcc](cbcc)**
 **[cbc](cbc)**
 **[c](c)**
