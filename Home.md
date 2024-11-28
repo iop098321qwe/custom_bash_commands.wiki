@@ -14,6 +14,8 @@ Information on the [functions](Functions), [aliases](Aliases), and settings of t
 
 Here will be information for configuring CBC
 
+## [Steps to Update](Steps-to-Update.md)
+
 ## Check Out These Pages for More Information
 
 * **[Commands](Commands)**
