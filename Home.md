@@ -10,9 +10,11 @@ Information on the [functions](Functions), [aliases](Aliases), and settings of t
 
 ## Installation
 
+Here will be information for installing CBC.
+
 ## Configuration
 
-Here will be information for configuring CBC
+Here will be information for configuring CBC.
 
 ## [Steps to Update](Steps-to-Update)
 
