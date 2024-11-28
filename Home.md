@@ -1,8 +1,16 @@
 # Welcome to the [custom_bash_commands](https://github.com/iop098321qwe/custom_bash_commands) wiki
 
+[Installation](#installation)
+
 ## Information
 
 Information on the [functions](Functions), [aliases](Aliases), and settings of the CBC as well as installation, maintenance, and additional helpful knowledge can be found here.
+
+## Installation
+
+## Configuration
+
+Here will be information for configuring CBC
 
 ## Check Out These Pages for More Information
 
