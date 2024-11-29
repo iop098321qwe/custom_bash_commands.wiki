@@ -6,6 +6,7 @@
 * [Installation](#installation)
 * [Configuration](#configuration)
 * [Steps to Update](#steps-to-update)
+* [Check Out These Pages for More Information](#check-out-these-pages-for-more-information)
 
 ## Information
 
