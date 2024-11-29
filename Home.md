@@ -2,7 +2,9 @@
 
 ## **Table of Contents**
 
+[Information](#information)
 [Installation](#installation)
+[Configuration](#configuration)
 
 ## Information
 
