@@ -24,4 +24,3 @@
 ## 5. Updating the `cbcs` and `cbcs -h` function
 
 ## 6. Updating the [wiki](https://github.com/iop098321qwe/custom_bash_commands/wiki)
-
