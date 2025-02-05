@@ -1,7 +1,5 @@
 # Welcome to the [custom_bash_commands](https://github.com/iop098321qwe/custom_bash_commands) wiki
 
-YOUR MOM GAY
-
 ## **Table of Contents**
 
 * [Information](#information)
