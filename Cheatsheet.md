@@ -9,6 +9,9 @@ Quick reference for daily CBC usage.
 - `updatecbc` update CBC scripts and reload.
 - `cbc pkg` manage optional CBC modules.
 - `wiki` open the wiki (see [Wiki Command](Wiki-Command)).
+- `wiki -C` open the Cheatsheet page.
+- `wiki -A` open the Alias Reference.
+- `wiki -F` open the Command Reference.
 
 ## Common Aliases
 

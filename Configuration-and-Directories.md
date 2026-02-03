@@ -9,12 +9,14 @@ and cache files. The behavior below reflects the current scripts.
 - `custom_bash_commands.sh` also checks and appends the same sourcing line if
   missing.
 - If `~/.bash_aliases` exists, it is sourced after CBC to preserve user aliases.
+- `custom_bash_commands.sh` sources `~/.cbc_aliases.sh` to load the alias catalog.
 - `display_info` runs once per interactive shell session, gated by the
   `CBC_INFO_SHOWN` environment variable.
 
 ## Directories Created
 
-`setup_directories` creates the following directories if they do not exist:
+`setup_directories` runs during shell startup and creates the following
+directories if they do not exist:
 
 - `~/Documents/Temporary/screenshots/`
 - `~/Documents/Temporary/recordings/raw/`

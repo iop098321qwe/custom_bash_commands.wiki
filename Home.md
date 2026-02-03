@@ -1,8 +1,11 @@
 # Custom Bash Commands Wiki
 
 Custom Bash Commands (CBC) is a personal automation toolkit for Bash on
-Arch Linux. It provides a consistent CLI layer with helper functions, a curated
-alias catalog, and a lightweight installer.
+Arch Linux. It provides a consistent CLI layer with helper
+functions, a curated alias catalog, and a lightweight installer. CBC uses
+gum when available for styled prompts, but falls back to plain Bash output
+when gum is not installed. Optional modules can be managed with `cbc pkg`
+and are tracked in `~/.config/cbc/packages.toml`.
 
 ## Quick Start
 
@@ -17,6 +20,7 @@ alias catalog, and a lightweight installer.
 - `cbcs` lists available functions and aliases (`cbcs -a` for details).
 - `updatecbc` pulls the latest scripts and reloads CBC.
 - `cbc pkg` manages optional CBC modules.
+- `wiki` opens the wiki and can jump to specific pages.
 
 ## Documentation Map
 

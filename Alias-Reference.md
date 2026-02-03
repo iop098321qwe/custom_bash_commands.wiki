@@ -5,7 +5,7 @@ depend on external tools (see [Dependencies](Dependencies)).
 
 | Alias | Expands To | Notes |
 | --- | --- | --- |
-| `bat` | `batcat` | Only set on Ubuntu-based systems. |
+| `bat` | `batcat` | Only set on Ubuntu-based systems (if used there). |
 | `c` | `clear` | Clear the terminal. |
 | `comm` | `commands` | Shortcut for `commands`. |
 | `commm` | `commandsmore` | Shortcut for `commandsmore`. |
@@ -23,7 +23,6 @@ depend on external tools (see [Dependencies](Dependencies)).
 | `hs` | `historysearch` | Fuzzy search shell history. |
 | `historysearch` | long pipeline | Copies chosen history to clipboard. |
 | `historysearchexact` | long pipeline | Exact match history copy. |
-| `i` | `sudo apt install` | Install packages. |
 | `imv` | `imv-x11` | Image viewer (X11). |
 | `la` | `eza ... -a` | Show all files with icons. |
 | `lar` | `eza ... -r -a` | Reverse sort with icons. |

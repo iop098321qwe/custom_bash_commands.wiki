@@ -25,17 +25,8 @@ and retry.
 
 ## `commands` output is empty or errors
 
-`commands` and `commandsmore` rely on `bat`/`batcat` and `cbcs`. Confirm `bat`
-is installed (or `batcat` on Ubuntu) and that CBC is sourced.
-
-## `i` alias uses apt on Arch
-
-The `i` alias expands to `sudo apt install`, which is not available on Arch.
-Override it in your `~/.bashrc` if you want an Arch-friendly install shortcut:
-
-```bash
-alias i='sudo pacman -S'
-```
+`commands` and `commandsmore` rely on `bat` and `cbcs`. Confirm `bat` is
+installed and that CBC is sourced.
 
 ## `ext` or `fh` not available
 

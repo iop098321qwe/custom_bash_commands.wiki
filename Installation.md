@@ -1,22 +1,23 @@
 # Installation
 
-CBC is designed for Arch Linux and expects Bash as the interactive shell. The
-installer assumes the repository lives in
+CBC targets Arch Linux and expects Bash as the interactive
+shell. The installer assumes the repository lives in
 `~/Documents/github_repositories/custom_bash_commands`.
 
 ## Install dependencies (Arch)
 
-Use `yay` to install the baseline tools:
+Use `pacman` to install the baseline tools:
 
 ```bash
-yay -S --needed \
+sudo pacman -S --needed \
   bash git curl python sed gawk coreutils findutils \
-  xdg-utils gum fzf bat eza neovim xclip
+  xdg-utils fzf bat eza neovim xclip
 ```
 
 Notes:
 
-- `bat` provides the `bat` binary on Arch (no `batcat` split).
+- Install `bat` for the `commands` and `commandsmore` aliases.
+- Install `gum` for styled prompts (CBC falls back when gum is missing).
 - Some aliases use `sudo`; ensure `sudo` is installed and configured.
 
 ## Install via the provided script

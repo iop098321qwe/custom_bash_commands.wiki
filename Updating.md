@@ -28,7 +28,8 @@ updatecbc
 - `~/.custom_bash_commands.sh`
 - `~/.cbc_aliases.sh`
 
-After copying, it reloads CBC and prints the version info.
+After copying, it reloads CBC and prints the version info. A confirmation
+prompt is shown before the overwrite (gum when available).
 
 ## Changelog and Releases
 

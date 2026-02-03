@@ -1,7 +1,7 @@
 # Command Reference
 
 This page documents the functions exposed by CBC. Use `cbcs` to verify the
-current command list in your shell.
+current command list in your shell and `cbcs -a` for descriptions.
 
 ## arch_dotfiles
 
@@ -170,8 +170,8 @@ Options:
 
 Notes:
 
-- Prompts for confirmation before overwriting `~/.custom_bash_commands.sh` and
-  `~/.cbc_aliases.sh`.
+- Prompts for confirmation (gum when available) before overwriting
+  `~/.custom_bash_commands.sh` and `~/.cbc_aliases.sh`.
 - Requires `git` and a network connection.
 
 ## wiki
@@ -187,11 +187,11 @@ wiki [-h|-c|-C|-A|-F]
 Options:
 
 - `-c` copy the wiki URL to the clipboard.
-- `-C` open the Commands page.
-- `-A` open the Aliases page.
-- `-F` open the Functions page.
+- `-C` open the Cheatsheet page.
+- `-A` open the Alias Reference page.
+- `-F` open the Command Reference page.
 - `-h` show help.
 
 Notes:
 
-- The Commands/Aliases/Functions pages link to consolidated references.
+- Clipboard copy requires `xclip`.

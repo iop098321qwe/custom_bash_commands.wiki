@@ -12,9 +12,9 @@ wiki [-h|-c|-C|-A|-F]
 
 - `-h` show help.
 - `-c` copy the wiki URL to the clipboard.
-- `-C` open the Commands page.
-- `-A` open the Aliases page.
-- `-F` open the Functions page.
+- `-C` open the Cheatsheet page.
+- `-A` open the Alias Reference page.
+- `-F` open the Command Reference page.
 
 ## Examples
 
@@ -22,9 +22,9 @@ wiki [-h|-c|-C|-A|-F]
 wiki
 wiki -c
 wiki -A
+wiki -F
 ```
 
 ## Notes
 
 - Clipboard copy requires `xclip`.
-- The Commands/Aliases/Functions pages link to consolidated references.

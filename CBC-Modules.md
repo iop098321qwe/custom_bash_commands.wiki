@@ -46,6 +46,8 @@ Behavior highlights:
 - `install` records a module in `packages.toml` without installing it.
 - `load` clones or copies missing modules and sources `cbc-module.sh` for each.
 - `list` shows manifest entries plus update status based on git metadata.
+- `list` reports `UPDATE AVAILABLE` when the local module differs from the
+  recorded or remote hash.
 - `update` fetches and fast-forwards git modules, then reloads modules.
 - `uninstall` removes the manifest entry and deletes local module files.
 
