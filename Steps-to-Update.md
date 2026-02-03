@@ -1,26 +1,40 @@
-# Steps for Updating [Custom Bash Commands (CBC)](https://github.com/iop098321qwe/custom_bash_commands)
+# Steps to Update
 
-**Table of Contents**
+Follow these steps when making changes to CBC scripts or documentation.
 
-* [Planning](#1-planning-the-edit-for-the-script)
-* [Changing]()
-* [Testing]()
-* [Reviewing](#4-reviewing-changes)
-* [Updating cbcs]()
-* [Updating Wiki](#6-updating-the-wiki)
+## 1. Plan the change
 
-## 1. Planning the edit for the script
+- Identify the user-facing behavior to update.
+- Locate the owning file in `custom_bash_commands.sh` or `cbc_aliases.sh`.
+- Confirm dependencies in `docs/dependencies.md`.
 
-## 2. Making the changes to the script
+## 2. Implement
 
-## 3. Testing the script
+- Add or modify functions in `custom_bash_commands.sh`.
+- Add or modify aliases in `cbc_aliases.sh`.
+- Follow the in-script section structure and `-h` usage pattern.
 
-## 4. Reviewing Changes
+## 3. Keep `cbcs` accurate
 
-1. Check for organizational structure.
+Update the following arrays in `custom_bash_commands.sh`:
 
-* Does it make sense?
+- `functions`
+- `aliases`
+- `function_details`
+- `alias_details`
 
-## 5. Updating the `cbcs` and `cbcs -h` function
+`cbcs` is the discovery source of truth. Do not leave it stale.
 
-## 6. Updating the [wiki](https://github.com/iop098321qwe/custom_bash_commands/wiki)
+## 4. Update documentation
+
+- `README.md` for user-facing behavior changes.
+- `docs/standard_operating_procedures.md` for process changes.
+- `docs/dependencies.md` if new tools are required.
+- This wiki for changes to commands or workflows.
+
+## 5. Manual test
+
+- Source CBC or open a fresh shell session.
+- Run each updated function with `-h` to validate help text.
+- Run `cbcs` and `cbcs -a` to ensure listings are current.
+- Verify any external tools required by the change are installed.

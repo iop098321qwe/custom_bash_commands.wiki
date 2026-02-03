@@ -1,30 +1,34 @@
-# Welcome to the [custom_bash_commands](https://github.com/iop098321qwe/custom_bash_commands) wiki
+# Custom Bash Commands Wiki
 
-## **Table of Contents**
+Custom Bash Commands (CBC) is a personal automation toolkit for Bash on
+Arch Linux. It provides a consistent CLI layer with helper functions, a curated
+alias catalog, and a lightweight installer.
 
-* [Information](#information)
-* [Installation](#installation)
-* [Configuration](#configuration)
-* [Steps to Update](#steps-to-update)
-* [Check Out These Pages for More Information](#check-out-these-pages-for-more-information)
+## Quick Start
 
-## Information
+- Start with [Installation](Installation) to install and source CBC.
+- Use the [Cheatsheet](Cheatsheet) for daily reference.
+- Review [Command Reference](Command-Reference) for core functions.
+- Review [Alias Reference](Alias-Reference) for shortcuts and shorthands.
 
-Information on the [functions](Functions), [aliases](Aliases), and settings of the CBC as well as installation, maintenance, and additional helpful knowledge can be found here.
+## Key Commands
 
-## Installation
+- `display_info` shows the current CBC version and entry points.
+- `cbcs` lists available functions and aliases (`cbcs -a` for details).
+- `updatecbc` pulls the latest scripts and reloads CBC.
+- `cbc pkg` manages optional CBC modules.
 
-Here will be information for installing CBC.
+## Documentation Map
 
-## Configuration
-
-Here will be information for configuring CBC.
-
-## [Steps to Update](Steps-to-Update)
-
-## Check Out These Pages for More Information
-
-* **[Commands](Commands)**
-* **[Aliases](Aliases)**
-* **[Functions](Functions)**
-* **[Additional Software](Additional-Software)**
+- [Installation](Installation)
+- [Cheatsheet](Cheatsheet)
+- [Configuration and Directories](Configuration-and-Directories)
+- [Command Reference](Command-Reference)
+- [Wiki Command](Wiki-Command)
+- [Alias Reference](Alias-Reference)
+- [CBC Modules](CBC-Modules)
+- [Updating](Updating)
+- [Dependencies](Dependencies)
+- [Additional Software](Additional-Software)
+- [Troubleshooting](Troubleshooting)
+- [Steps to Update](Steps-to-Update)
