@@ -1,26 +1,18 @@
 # Installation
 
-CBC targets Arch Linux and expects Bash as the interactive
-shell. The installer assumes the repository lives in
-`~/Documents/github_repositories/custom_bash_commands`.
+CBC expects this exact repository path when using `install_cbc.sh`:
 
-## Install dependencies (Arch)
+`~/Documents/github_repositories/custom_bash_commands`
 
-Use `pacman` to install the baseline tools:
+If the repository is in a different location, the installer exits with an
+error.
 
-```bash
-sudo pacman -S --needed \
-  bash git curl python sed gawk coreutils findutils \
-  xdg-utils fzf bat eza neovim xclip
-```
+## 1) Install dependencies
 
-Notes:
+Install the tools listed in [Dependencies](Dependencies) with your distro
+package manager before running the installer.
 
-- Install `bat` for the `commands` and `commandsmore` aliases.
-- Install `gum` for styled prompts (CBC falls back when gum is missing).
-- Some aliases use `sudo`; ensure `sudo` is installed and configured.
-
-## Install via the provided script
+## 2) Install with the provided script
 
 ```bash
 mkdir -p ~/Documents/github_repositories
@@ -30,18 +22,21 @@ cd ~/Documents/github_repositories/custom_bash_commands
 ./install_cbc.sh
 ```
 
-The installer:
+The installer does the following:
 
-- Verifies the repository path.
+- Verifies the current path is the expected repository location.
 - Copies `custom_bash_commands.sh` to `~/.custom_bash_commands.sh`.
 - Copies `cbc_aliases.sh` to `~/.cbc_aliases.sh`.
-- Appends `source ~/.custom_bash_commands.sh` to `~/.bashrc` if missing.
+- Marks both copied files executable.
+- Appends `source ~/.custom_bash_commands.sh` to `~/.bashrc` when missing.
+- Creates these directories:
+  - `~/Documents/Temporary/screenshots/`
+  - `~/Documents/Temporary/recordings/raw/`
+  - `~/Documents/Temporary/recordings/edited/`
+  - `~/Documents/github_repositories`
+- Waits five seconds, then sources `~/.bashrc`.
 
-Open a new shell or run `refresh` to load CBC.
-
-## Manual install
-
-If you prefer not to run the installer:
+## 3) Manual install (optional)
 
 ```bash
 cp custom_bash_commands.sh ~/.custom_bash_commands.sh
@@ -49,8 +44,10 @@ cp cbc_aliases.sh ~/.cbc_aliases.sh
 chmod +x ~/.custom_bash_commands.sh ~/.cbc_aliases.sh
 ```
 
-Add this to the end of `~/.bashrc` if it is not already present:
+Add this line to `~/.bashrc` if it is not already present:
 
 ```bash
 source ~/.custom_bash_commands.sh
 ```
+
+Open a new shell or run `refresh` to load CBC.

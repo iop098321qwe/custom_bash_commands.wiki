@@ -1,31 +1,31 @@
 # Dependencies
 
-CBC targets Arch Linux. Install these tools for the full
-feature set.
+This page matches the current dependency list in
+`custom_bash_commands/docs/dependencies.md`.
 
-## Required (baseline)
+## Required
 
 - bash
 - git
 - curl
-- python
 - sed
-- gawk
-- coreutils (for `sha256sum`, `sort`, `xargs`)
-- findutils (for `find`)
-- xdg-utils (for `xdg-open`)
+- awk
+- sha256sum
+- find
+- sort
+- xargs
+- man
+- xdg-open
+- setsid
+- gum
 - fzf
-- bat
+- bat or batcat
 - eza
-- neovim
+- imv-x11
+- nvim
+- wl-copy
 
-## Recommended for full functionality
+## Optional
 
-These are used by specific commands or aliases:
-
-- gum (UI styling; CBC falls back when missing)
-- xclip (clipboard integration for history search and URL copy)
-- imv (image viewer for `imv` alias)
-- zellij (terminal multiplexer for `z` alias)
-- sudo (used by `s` and `please` aliases)
-- yt-dlp (media utilities referenced in the main script)
+- zellij
+- sudo

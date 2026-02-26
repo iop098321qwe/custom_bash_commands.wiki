@@ -14,16 +14,16 @@ Follow these steps when making changes to CBC scripts or documentation.
 - Add or modify aliases in `cbc_aliases.sh`.
 - Follow the in-script section structure and `-h` usage pattern.
 
-## 3. Keep `cbcs` accurate
+## 3. Keep `cbc list` accurate
 
 Update the following arrays in `custom_bash_commands.sh`:
 
-- `functions`
-- `aliases`
-- `function_details`
-- `alias_details`
+- `function_names`
+- `function_descs`
+- `alias_names`
+- `alias_descs`
 
-`cbcs` is the discovery source of truth. Do not leave it stale.
+`cbc list` is the discovery source of truth. Do not leave it stale.
 
 ## 4. Update documentation
 
@@ -36,5 +36,6 @@ Update the following arrays in `custom_bash_commands.sh`:
 
 - Source CBC or open a fresh shell session.
 - Run each updated function with `-h` to validate help text.
-- Run `cbcs` and `cbcs -a` to ensure listings are current.
+- Run `cbc list` and `cbc list -v` to ensure listings are current.
+- Run `cbc doctor` to validate dependencies and key files.
 - Verify any external tools required by the change are installed.

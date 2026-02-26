@@ -1,19 +1,7 @@
 # Command Reference
 
-This page documents the functions exposed by CBC. Use `cbcs` to verify the
-current command list in your shell and `cbcs -a` for descriptions.
-
-## arch_dotfiles
-
-Open the Arch Linux dotfiles repository in your default browser.
-
-```bash
-arch_dotfiles [-h]
-```
-
-Options:
-
-- `-h` shows help.
+Use `cbc list` and `cbc list -v` to view the current command and alias catalog
+from your shell.
 
 ## cbc
 
@@ -25,12 +13,78 @@ cbc [subcommand]
 
 Subcommands:
 
-- `pkg` manage CBC modules (see below).
+- `config`
+- `doctor`
+- `list`
+- `pkg`
+- `test`
+- `update`
+- `-h`
+
+## cbc config
+
+Create or edit CBC config.
+
+```bash
+cbc config [-f]
+cbc config edit [--reset]
+cbc config -e [--reset]
+```
+
+Options:
+
+- `-h`, `--help` show help.
+- `-f` overwrite existing config file.
+- `-e` open config editor flow.
+
+## cbc config edit
+
+Open CBC config in editor.
+
+```bash
+cbc config edit [--reset]
+cbc config -e [--reset]
+```
+
+Options:
+
+- `-h`, `--help` show help.
+- `--reset` rewrite defaults before opening editor.
+
+Notes:
+
+- Uses `$EDITOR` when valid.
+- Falls back to `nvim`.
+
+## cbc doctor
+
+Run diagnostics for dependencies, files, modules, and network checks.
+
+```bash
+cbc doctor [-h]
+```
+
+## cbc list
+
+List available CBC functions and aliases.
+
+```bash
+cbc list [options] [commands|aliases]
+```
+
+Options:
+
 - `-h` show help.
+- `-v` show descriptions.
+
+Filters:
+
+- `commands` (or `command`, `functions`, `function`)
+- `aliases` (or `alias`)
 
 ## cbc pkg
 
-Manage CBC modules defined in `packages.toml`.
+Manage modules tracked in `~/.config/cbc/packages.toml`.
 
 ```bash
 cbc pkg [subcommand]
@@ -38,147 +92,93 @@ cbc pkg [subcommand]
 
 Subcommands:
 
-- `install <creator/repo|git-url|path>` record a module in the manifest.
-- `list` show manifest entries and update status (default).
-- `load` clone/install modules and source each entrypoint.
-- `uninstall <creator/repo|module-name>` remove a module from manifest and disk.
-- `update` fast-forward installed module repositories and refresh metadata.
-- `-h` show help.
+- `install <creator/repo|git-url|path>`
+- `list` (default)
+- `load`
+- `uninstall <creator/repo|module-name>`
+- `update`
+- `-h`
 
-Examples:
+## cbc test
+
+Reload CBC scripts from a local repository.
 
 ```bash
-cbc pkg
-cbc pkg install creator/example-module
-cbc pkg load
-cbc pkg update
+cbc test [repo-path]
 ```
 
-## cbcs
+Notes:
 
-List CBC functions and aliases. Use `-a` for descriptions.
+- Default repo path is `~/Documents/github_repositories/custom_bash_commands`.
+
+## cbc update
+
+Update local CBC scripts and reload them.
 
 ```bash
-cbcs [-h|-a]
+cbc update [-v]
 ```
 
 Options:
 
-- `-a` show descriptions.
 - `-h` show help.
+- `-v` enable verbose update logging.
+
+## cbc update check
+
+Check GitHub for the latest release tag and compare against local version.
+
+```bash
+cbc update check
+```
 
 ## changes
 
-Open the CBC changelog in a browser or copy its URL.
+Open changelog URL, or copy it to clipboard.
 
 ```bash
 changes [-h|-c]
 ```
 
-Options:
-
-- `-c` copy the changelog URL to the clipboard.
-- `-h` show help.
-
-## display_info
-
-Show CBC version information. Runs automatically once per interactive session.
-
-```bash
-display_info [-h]
-```
-
-Options:
-
-- `-h` show help.
-
 ## display_version
 
-Print the current CBC version banner with quick links.
+Print current CBC version banner.
 
 ```bash
 display_version [-h]
 ```
 
-Options:
+Alias:
 
-- `-h` show help.
+- `dv`
 
 ## dotfiles
 
-Open the dotfiles repository in your default browser.
+Open dotfiles repository URL.
 
 ```bash
 dotfiles [-h]
 ```
 
-Options:
+## readme
 
-- `-h` show help.
-
-## regex_help
-
-Display regex cheat-sheets for popular flavors.
+Open README URL, or copy it to clipboard.
 
 ```bash
-regex_help [-f <flavor>] [-i] [-l] [-h]
+readme [-h|-c]
 ```
-
-Options:
-
-- `-f <flavor>` show a specific flavor (default: PCRE).
-- `-i` choose a flavor interactively (gum, fzf, or select).
-- `-l` list available flavors and typical tools.
-- `-h` show help.
 
 ## releases
 
-Open the CBC releases page in a browser or copy its URL.
+Open releases URL, or copy it to clipboard.
 
 ```bash
 releases [-h|-c]
 ```
 
-Options:
-
-- `-c` copy the releases URL to the clipboard.
-- `-h` show help.
-
-## setup_directories
-
-Create commonly used directories under `~/Documents`.
-
-```bash
-setup_directories [-h]
-```
-
-Options:
-
-- `-h` show help.
-
-## updatecbc
-
-Update CBC scripts via sparse checkout and reload the shell configuration.
-
-```bash
-updatecbc [-h]
-```
-
-Options:
-
-- `-h` show help.
-
-Notes:
-
-- Prompts for confirmation (gum when available) before overwriting
-  `~/.custom_bash_commands.sh` and `~/.cbc_aliases.sh`.
-- Requires `git` and a network connection.
-
 ## wiki
 
-Open the CBC wiki in your default browser or copy its URL.
-
-See [Wiki Command](Wiki-Command) for full usage and examples.
+Open wiki URL, or jump to selected wiki pages.
 
 ```bash
 wiki [-h|-c|-C|-A|-F]
@@ -186,12 +186,12 @@ wiki [-h|-c|-C|-A|-F]
 
 Options:
 
-- `-c` copy the wiki URL to the clipboard.
-- `-C` open the Cheatsheet page.
-- `-A` open the Alias Reference page.
-- `-F` open the Command Reference page.
 - `-h` show help.
+- `-c` copy wiki URL.
+- `-C` open Cheatsheet page.
+- `-A` open Alias Reference page.
+- `-F` open Command Reference page.
 
-Notes:
+Clipboard note:
 
-- Clipboard copy requires `xclip`.
+- URL copy options use `wl-copy`.

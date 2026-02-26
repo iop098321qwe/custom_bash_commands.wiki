@@ -27,4 +27,4 @@ wiki -F
 
 ## Notes
 
-- Clipboard copy requires `xclip`.
+- Clipboard copy requires `wl-copy`.

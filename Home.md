@@ -1,26 +1,26 @@
 # Custom Bash Commands Wiki
 
-Custom Bash Commands (CBC) is a personal automation toolkit for Bash on
-Arch Linux. It provides a consistent CLI layer with helper
-functions, a curated alias catalog, and a lightweight installer. CBC uses
-gum when available for styled prompts, but falls back to plain Bash output
-when gum is not installed. Optional modules can be managed with `cbc pkg`
-and are tracked in `~/.config/cbc/packages.toml`.
+Custom Bash Commands (CBC) is a Bash toolkit for Linux shells. It provides
+the `cbc` command group, standalone helper commands, and a curated alias
+catalog loaded from `~/.cbc_aliases.sh`.
 
 ## Quick Start
 
-- Start with [Installation](Installation) to install and source CBC.
-- Use the [Cheatsheet](Cheatsheet) for daily reference.
-- Review [Command Reference](Command-Reference) for core functions.
-- Review [Alias Reference](Alias-Reference) for shortcuts and shorthands.
+- Follow [Installation](Installation) to install CBC.
+- Use [Cheatsheet](Cheatsheet) for day-to-day command lookup.
+- Use [Command Reference](Command-Reference) for command usage and options.
+- Use [Alias Reference](Alias-Reference) for loaded aliases.
 
-## Key Commands
+## Core Commands
 
-- `display_info` shows the current CBC version and entry points.
-- `cbcs` lists available functions and aliases (`cbcs -a` for details).
-- `updatecbc` pulls the latest scripts and reloads CBC.
-- `cbc pkg` manages optional CBC modules.
-- `wiki` opens the wiki and can jump to specific pages.
+- `display_version` (alias `dv`) prints the current CBC version banner.
+- `cbc list` and `cbc list -v` show available functions and aliases.
+- `cbc doctor` validates dependencies, files, modules, and network access.
+- `cbc config` manages `~/.config/cbc/cbc.config`.
+- `cbc pkg` manages modules in `~/.config/cbc/packages.toml`.
+- `cbc update check` checks GitHub for a newer release.
+- `cbc update` updates local CBC scripts and reloads them.
+- `wiki` opens this wiki or jumps directly to selected pages.
 
 ## Documentation Map
 

@@ -1,37 +1,39 @@
 # Updating
 
-CBC supports two update paths: an automatic release check on shell startup and
-the manual `updatecbc` command.
+CBC update behavior is manual and command-driven.
 
-## Automatic Release Check
-
-On shell startup, CBC checks GitHub releases and caches the latest version in:
-
-- `~/.cache/custom_bash_commands/update_check`
-
-You can tune the timing with:
-
-- `CBC_UPDATE_CHECK_INTERVAL` (seconds; default 43200)
-- `CBC_UPDATE_NOTIFY_INTERVAL` (seconds; default 21600)
-
-When a newer version is found, CBC prints a banner with the update command and
-the release URL.
-
-## Manual Update
+## Check for updates
 
 ```bash
-updatecbc
+cbc update check
 ```
 
-`updatecbc` performs a sparse checkout of the repository and overwrites:
+`cbc update check` calls the GitHub latest release API and compares the newest
+tag to your local `CBC_VERSION`.
 
-- `~/.custom_bash_commands.sh`
-- `~/.cbc_aliases.sh`
+## Update scripts
 
-After copying, it reloads CBC and prints the version info. A confirmation
-prompt is shown before the overwrite (gum when available).
+```bash
+cbc update
+```
 
-## Changelog and Releases
+Optional verbose output:
 
-- `changes` opens the changelog in a browser.
-- `releases` opens the GitHub releases page.
+```bash
+cbc update -v
+```
+
+What `cbc update` does:
+
+- Prompts for confirmation before overwriting local files.
+- Performs a temporary sparse checkout of the GitHub repository.
+- Copies updated scripts to:
+  - `~/.custom_bash_commands.sh`
+  - `~/.cbc_aliases.sh`
+- Reloads CBC in the current shell.
+
+## Related commands
+
+- `changes` opens the changelog URL.
+- `releases` opens the releases page URL.
+- `readme` opens the README URL.

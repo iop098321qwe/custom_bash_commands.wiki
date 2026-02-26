@@ -1,41 +1,32 @@
 # Cheatsheet
 
-Quick reference for daily CBC usage.
+Quick reference for current CBC commands and aliases.
 
-## Core Commands
+## Core commands
 
-- `cbcs` list commands and aliases (`cbcs -a` for details).
-- `display_info` show the current CBC version banner.
-- `updatecbc` update CBC scripts and reload.
-- `cbc pkg` manage optional CBC modules.
-- `wiki` open the wiki (see [Wiki Command](Wiki-Command)).
-- `wiki -C` open the Cheatsheet page.
-- `wiki -A` open the Alias Reference.
-- `wiki -F` open the Command Reference.
+- `cbc list` list commands and aliases.
+- `cbc list -v` list commands and aliases with descriptions.
+- `display_version` (alias `dv`) print current version banner.
+- `cbc doctor` run diagnostics.
+- `cbc config edit` open config file in your editor.
+- `cbc update check` check for a newer release.
+- `cbc update` update local CBC scripts.
+- `wiki` open the wiki.
 
-## Common Aliases
+## Module basics
 
-- `commands` or `commandsmore` show the command catalog with `bat`.
-- `refresh` reload `~/.bashrc` and clear the screen.
-- `line` open a file at a specific line in Neovim.
-- `nv` fuzzy-select files into Neovim.
-- `hsearch` / `hse` search shell history and copy to clipboard.
+- `cbc pkg install creator/repo` record a module source.
+- `cbc pkg load` install missing modules and source entrypoints.
+- `cbc pkg list` show module status.
+- `cbc pkg update` update installed module repositories.
+- `cbc pkg uninstall creator/repo` remove tracked module.
 
-## Files and Media
+## Common aliases
 
-- `ls`, `ll`, `la`, `lt` use `eza` for rich listings.
-- `imv` launch the image viewer.
-- `myip` show public IP address.
-
-## Update Flow
-
-- `changes` open the changelog.
-- `releases` open GitHub releases.
-- `updatecbc` update the scripts.
-
-## Module Basics
-
-- `cbc pkg install creator/repo` record a module.
-- `cbc pkg load` install and source modules.
-- `cbc pkg list` show installed modules and status.
-- `cbc pkg update` update modules and reload.
+- `refresh` reload `~/.bashrc` and clear terminal.
+- `editbash` open `.bashrc` in `$EDITOR`.
+- `fman` fuzzy-find and open manual pages.
+- `ls`, `ll`, `la`, `lt` use `eza` for directory listings.
+- `imv` open `imv-x11`.
+- `myip` print public IP address.
+- `ucbc` run `cbc update`.

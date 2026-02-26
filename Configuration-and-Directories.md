@@ -1,49 +1,56 @@
 # Configuration and Directories
 
-CBC configures itself at shell startup and manages a small set of directories
-and cache files. The behavior below reflects the current scripts.
+This page reflects current behavior in `custom_bash_commands.sh` and
+`install_cbc.sh`.
 
-## Shell Integration
+## CBC config file
 
-- `install_cbc.sh` appends `source ~/.custom_bash_commands.sh` to `~/.bashrc`.
-- `custom_bash_commands.sh` also checks and appends the same sourcing line if
-  missing.
-- If `~/.bash_aliases` exists, it is sourced after CBC to preserve user aliases.
-- `custom_bash_commands.sh` sources `~/.cbc_aliases.sh` to load the alias catalog.
-- `display_info` runs once per interactive shell session, gated by the
-  `CBC_INFO_SHOWN` environment variable.
+CBC reads configuration from `~/.config/cbc/cbc.config` when the file exists.
 
-## Directories Created
+Supported keys:
 
-`setup_directories` runs during shell startup and creates the following
-directories if they do not exist:
+- `CBC_SHOW_BANNER` (`true` or `false`)
+- `CBC_BANNER_MODE` (`full` or `minimal`)
+- `CBC_SOURCE_BASH_ALIASES` (`true` or `false`)
+- `CBC_LIST_SHOW_DESCRIPTIONS` (`true` or `false`)
+
+Use these commands to manage the file:
+
+- `cbc config` (write defaults)
+- `cbc config -f` (overwrite existing config)
+- `cbc config edit [--reset]`
+- `cbc config -e [--reset]`
+
+## Shell startup behavior
+
+When CBC is sourced in an interactive shell:
+
+- It loads config values from `~/.config/cbc/cbc.config` when present.
+- It auto-loads modules from `~/.config/cbc/modules`.
+- It prints the version banner once per session when
+  `CBC_SHOW_BANNER=true`.
+- It sources `~/.cbc_aliases.sh` when the file exists.
+- It warns when `~/.cbc_aliases.sh` is missing.
+- It sources `~/.bash_aliases` when `CBC_SOURCE_BASH_ALIASES=true` and the
+  file exists.
+
+## Managed module paths
+
+Defaults used by CBC:
+
+- `CBC_CONFIG_DIR=~/.config/cbc`
+- `CBC_CONFIG_FILE=~/.config/cbc/cbc.config`
+- `CBC_MODULE_ROOT=~/.config/cbc/modules`
+- `CBC_PACKAGE_MANIFEST=~/.config/cbc/packages.toml`
+- `CBC_MODULE_ENTRYPOINT=cbc-module.sh`
+
+You can override these with environment variables before sourcing CBC.
+
+## Directories created by the installer
+
+`install_cbc.sh` creates these directories:
 
 - `~/Documents/Temporary/screenshots/`
 - `~/Documents/Temporary/recordings/raw/`
 - `~/Documents/Temporary/recordings/edited/`
-- `~/Documents/github_repositories/`
-
-Note: the help text for `setup_directories` references “Grymm's Grimoires,” but
-the current implementation does not create that directory.
-
-## CBC Module Paths
-
-CBC modules are stored under `~/.config/cbc` by default:
-
-- `CBC_CONFIG_DIR` (default: `~/.config/cbc`)
-- `CBC_MODULE_ROOT` (default: `~/.config/cbc/modules`)
-- `CBC_PACKAGE_MANIFEST` (default: `~/.config/cbc/packages.toml`)
-- `CBC_MODULE_ENTRYPOINT` (default: `cbc-module.sh`)
-
-You can override these variables in your shell environment before sourcing CBC.
-
-## Update Check Cache
-
-The release check caches metadata in:
-
-- `~/.cache/custom_bash_commands/update_check`
-
-You can control polling behavior with:
-
-- `CBC_UPDATE_CHECK_INTERVAL` (seconds; default 43200)
-- `CBC_UPDATE_NOTIFY_INTERVAL` (seconds; default 21600)
+- `~/Documents/github_repositories`

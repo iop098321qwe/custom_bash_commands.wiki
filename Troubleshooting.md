@@ -2,33 +2,35 @@
 
 ## Installer path error
 
-`install_cbc.sh` requires the repository to be located at:
+`install_cbc.sh` requires the repository at:
 
 - `~/Documents/github_repositories/custom_bash_commands`
 
-If the path is different, move the repository and rerun the installer.
+Move the repository to that path and rerun the installer.
 
-## Commands not found after install
+## CBC commands not found after install
 
-- Confirm `source ~/.custom_bash_commands.sh` is in `~/.bashrc`.
-- Run `refresh` or open a new shell session.
+- Confirm `source ~/.custom_bash_commands.sh` exists in `~/.bashrc`.
+- Run `refresh` or open a new shell.
+- Check that `~/.custom_bash_commands.sh` exists.
 
-## Clipboard features fail
+## Alias file warning at startup
 
-`wiki -c`, `changes -c`, and history search aliases require `xclip`. Install it
-or remove the `-c` option.
+CBC warns when `~/.cbc_aliases.sh` is missing. Re-run `install_cbc.sh` or copy
+`cbc_aliases.sh` to `~/.cbc_aliases.sh` manually.
 
-## `updatecbc` fails
+## Clipboard copy options fail
 
-`updatecbc` requires `git` and a network connection. Ensure both are available
-and retry.
+`wiki -c`, `changes -c`, `readme -c`, and `releases -c` use `wl-copy`.
+Install `wl-copy` and retry.
 
-## `commands` output is empty or errors
+## `cbc list` formatting looks plain
 
-`commands` and `commandsmore` rely on `bat` and `cbcs`. Confirm `bat` is
-installed and that CBC is sourced.
+`cbc list` uses `bat` first, then `batcat`. If neither is installed, CBC prints
+plain output.
 
-## `ext` or `fh` not available
+## `cbc update` or `cbc pkg` fails
 
-The `ext` and `fh` aliases map to `extract` and `filehash`. If those functions
-are not available in your environment, the aliases will fail.
+- Ensure `git` is installed.
+- Ensure network access to GitHub.
+- Use `cbc doctor` to check dependencies and network status.
